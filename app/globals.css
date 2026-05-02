@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: 255 255 255;
+  --foreground: 17 24 39;
+  --muted: 83 93 110;
+  --subtle: 246 247 249;
+  --border: 225 229 235;
+  --accent: 37 99 235;
+  --accent-foreground: 255 255 255;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: 8 10 14;
+  --foreground: 242 244 248;
+  --muted: 164 172 185;
+  --subtle: 18 21 28;
+  --border: 43 49 62;
+  --accent: 96 165 250;
+  --accent-foreground: 7 10 16;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: rgb(var(--background));
+  color: rgb(var(--foreground));
+  font-family: Inter, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgb(var(--accent) / 0.14);
+  color: rgb(var(--foreground));
+}
+
+a,
+button {
+  outline-color: rgb(var(--accent));
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.section-shell {
+  margin-inline: auto;
+  width: min(100% - 2rem, 1120px);
+}
+
+@media (min-width: 768px) {
+  .section-shell {
+    width: min(100% - 4rem, 1120px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+  }
+}

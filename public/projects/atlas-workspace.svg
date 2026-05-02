@@ -1,0 +1,22 @@
+<svg width="720" height="540" viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Echo Coach preview</title>
+  <desc id="desc">Minimal multimodal coaching interface with transcript, response, and feedback modules.</desc>
+  <rect width="720" height="540" fill="#F7F8FA"/>
+  <rect x="54" y="52" width="612" height="436" rx="8" fill="#FFFFFF" stroke="#E1E5EB"/>
+  <rect x="88" y="88" width="112" height="12" rx="6" fill="#111827"/>
+  <rect x="88" y="122" width="210" height="9" rx="4.5" fill="#CBD5E1"/>
+  <rect x="88" y="155" width="542" height="1" fill="#E5E7EB"/>
+  <rect x="88" y="192" width="120" height="10" rx="5" fill="#64748B"/>
+  <rect x="246" y="186" width="190" height="22" rx="8" fill="#DBEAFE"/>
+  <rect x="458" y="186" width="112" height="22" rx="8" fill="#EFF6FF"/>
+  <rect x="88" y="250" width="96" height="10" rx="5" fill="#64748B"/>
+  <rect x="246" y="244" width="282" height="22" rx="8" fill="#111827"/>
+  <rect x="88" y="308" width="136" height="10" rx="5" fill="#64748B"/>
+  <rect x="246" y="302" width="154" height="22" rx="8" fill="#DBEAFE"/>
+  <rect x="424" y="302" width="156" height="22" rx="8" fill="#EFF6FF"/>
+  <rect x="88" y="366" width="106" height="10" rx="5" fill="#64748B"/>
+  <rect x="246" y="360" width="224" height="22" rx="8" fill="#DBEAFE"/>
+  <path d="M246 172V402M352 172V402M458 172V402M564 172V402" stroke="#E5E7EB"/>
+  <circle cx="592" cy="96" r="24" fill="#EEF6FF"/>
+  <path d="M583 96H601M592 87V105" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+</svg>

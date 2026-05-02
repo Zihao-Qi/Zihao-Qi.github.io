@@ -1,0 +1,23 @@
+<svg width="720" height="540" viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Lean Proof Generation preview</title>
+  <desc id="desc">Minimal formal reasoning interface with proof plan, generated code, and compiler feedback.</desc>
+  <rect width="720" height="540" fill="#F7F8FA"/>
+  <rect x="54" y="52" width="612" height="436" rx="8" fill="#FFFFFF" stroke="#E1E5EB"/>
+  <rect x="86" y="84" width="96" height="340" rx="8" fill="#F1F5F9"/>
+  <rect x="108" y="112" width="48" height="8" rx="4" fill="#111827"/>
+  <rect x="108" y="148" width="52" height="52" rx="8" fill="#DBEAFE"/>
+  <rect x="108" y="224" width="52" height="52" rx="8" fill="#FFFFFF" stroke="#D9E1EA"/>
+  <rect x="108" y="300" width="52" height="52" rx="8" fill="#FFFFFF" stroke="#D9E1EA"/>
+  <rect x="216" y="92" width="318" height="290" rx="8" fill="#111827"/>
+  <rect x="250" y="132" width="158" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="250" y="168" width="236" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.42"/>
+  <rect x="250" y="196" width="198" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.42"/>
+  <rect x="250" y="252" width="86" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="250" y="278" width="178" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.32"/>
+  <rect x="250" y="304" width="136" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.32"/>
+  <rect x="560" y="92" width="72" height="28" rx="8" fill="#2563EB"/>
+  <rect x="560" y="145" width="72" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="560" y="173" width="52" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="216" y="406" width="238" height="28" rx="8" fill="#F1F5F9"/>
+  <rect x="238" y="416" width="116" height="8" rx="4" fill="#111827"/>
+</svg>
